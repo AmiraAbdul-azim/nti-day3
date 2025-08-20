@@ -1,0 +1,139 @@
+
+
+    body{
+        background:#f9f9f9;
+    }
+ .topbar{
+    background:#148a7b;
+    color:#fff;
+    padding:8px 0;
+  }
+  .topbar .container{
+    width:95%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+
+  .brand{
+    font-weight:700;
+    font-size:1.6rem;
+    line-height:1;
+  }
+  .brand span{
+    font-size:0.75rem;
+    font-weight:400;
+  }
+
+  .search-box{
+    flex:1;
+    margin:0 20px;
+    position:relative;
+    
+    margin-right: 100px;
+  }
+  .search-box input{
+   width:750px;
+    padding:6px 10px 6px 55px; 
+    border:none;
+    border-radius:2px;
+    font-size:0.9rem;
+    
+  }
+  .search-box input:focus{
+    outline:none;
+  }
+  .search-box i{
+    position:absolute;
+    right:8px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#d9534f; 
+    font-size:1rem;
+    cursor:pointer;
+  }
+
+  .menu-icon{
+    font-size:1.5rem;
+    cursor:pointer;
+  }
+    
+   
+    .breadcrumb-wrap{
+        background:#f1f1f1;
+        padding:8px 12px;
+        border:1px solid #ddd;
+        border-radius:5px;
+    }
+    .breadcrumb{
+        --bs-breadcrumb-divider:"/";
+    margin:0;
+}
+    .breadcrumb a{
+        color:#148a7b;
+        text-decoration:none;
+    }
+    
+    .box{background:#fff;
+        border:1px solid #ddd;
+        border-radius:6px;
+    }
+    .content-title{
+        color:#148a7b;
+        font-weight:700;
+          
+    }
+    .muted{
+        color:#666;
+        font-size:.9rem;
+        display:flex;
+        align-items:center;
+        gap:10px;
+    }
+    .author-img{
+        width:35px;
+        height:35px;
+        border-radius:50%;
+        object-fit:cover;
+        border:1px solid #ddd;
+    }
+    .hero-img{
+        width:100%;
+        height: 350px;
+        border-radius:6px;
+        object-fit:cover;
+    }
+    .section-head{
+        background:#f1f1f1;
+        padding:8px 12px;
+        font-weight:600;
+        border-bottom:1px solid #ddd;
+    }
+    .content-list li a{
+        text-decoration:none;
+        color:#30655e;;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .related a{
+        display:block;
+        color:#148a7b;
+        text-decoration:none;
+        margin-bottom:.35rem;
+          font-weight: bold;
+    }
+    .related a:hover{
+        text-decoration:underline;
+    }
+    .thumb img{
+        width:100%;
+        height:106px;
+        object-fit:cover;
+        border-radius:6px;
+    }
+    .thumb span{
+        font-size:.9rem;
+        display:block;
+        margin-top:.3rem;
+        text-align:center;
+    }
